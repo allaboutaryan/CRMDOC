@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-pagebg text-textdark font-sans antialiased;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  
+  h1 {
+    @apply text-navy font-semibold text-[28px];
+  }
+  
+  h2 {
+    @apply text-textdark font-semibold text-[22px];
+  }
+
+  h3 {
+    @apply text-textdark font-medium text-[18px];
+  }
+}
+
+/* Custom Scrollbar for better aesthetics */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F0F9FF;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Simple CSS classes for smooth transition and layouts */
+.transition-all-200 {
+  transition: all 200ms ease;
+}
+
+/* Tooth grid specific layout */
+.tooth-btn {
+  @apply border border-borderdefault rounded p-2 text-center text-xs font-semibold cursor-pointer transition-all duration-200 select-none;
+}
